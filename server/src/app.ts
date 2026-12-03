@@ -6,4 +6,4 @@ app.get('/api/health', (_req, res) => {
   res.json({ status: 'ok' })
 })
 
-export { app }
+export default app
