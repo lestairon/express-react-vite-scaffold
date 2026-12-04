@@ -1,0 +1,4 @@
+order_id,customer_id,customer_name,amount,currency,status,created_at
+o1,c1,Ana Gomez,120.50,USD,paid,2026-11-01T14:00:00Z
+o2,c2,Ben Carter,250000,COP,pending,2026-11-15T09:30:00Z
+o3,c1,Ana Gomez,75.00,USD,refunded,2026-12-01T18:45:00Z

@@ -1,0 +1,51 @@
+[
+  {
+    "id": 1,
+    "name": "Books item 1",
+    "category": "Books",
+    "price": 1,
+    "tags": [],
+    "stock": 0
+  },
+  {
+    "id": 2,
+    "name": "Electronics item 2",
+    "category": "Electronics",
+    "price": 80.19,
+    "tags": [
+      "new"
+    ],
+    "stock": 37
+  },
+  {
+    "id": 3,
+    "name": "Home item 3",
+    "category": "Home",
+    "price": 159.38,
+    "tags": [
+      "sale"
+    ],
+    "stock": 24
+  },
+  {
+    "id": 4,
+    "name": "Toys item 4",
+    "category": "Toys",
+    "price": 38.57,
+    "tags": [
+      "new",
+      "sale"
+    ],
+    "stock": 11
+  },
+  {
+    "id": 5,
+    "name": "Sports item 5",
+    "category": "Sports",
+    "price": 117.76,
+    "tags": [
+      "popular"
+    ],
+    "stock": 48
+  }
+]

@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "title": "Write health test",
+    "assignee": "Ana",
+    "due": "2026-12-04",
+    "status": "todo"
+  },
+  {
+    "id": 2,
+    "title": "Load fixtures",
+    "assignee": "Ben",
+    "due": "2026-12-05",
+    "status": "in_progress"
+  },
+  {
+    "id": 3,
+    "title": "Set up Vite proxy",
+    "assignee": "Carla",
+    "due": "2026-12-03",
+    "status": "done"
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "name": "Desk lamp",
+    "category": "Home",
+    "price": 25.5,
+    "tags": [
+      "sale"
+    ],
+    "stock": 4
+  },
+  {
+    "id": 1,
+    "name": "Desk lamp",
+    "category": "Home",
+    "price": 25.5,
+    "tags": [
+      "sale"
+    ],
+    "stock": 4
+  },
+  {
+    "id": 2,
+    "name": "  ",
+    "category": "Home",
+    "price": "19.99",
+    "tags": [
+      "sale"
+    ],
+    "stock": 4
+  },
+  {
+    "id": 3,
+    "name": "Desk lamp",
+    "category": "home",
+    "price": -5,
+    "tags": [
+      "sale"
+    ],
+    "stock": -1
+  },
+  {
+    "id": 4,
+    "name": "Desk lamp",
+    "category": "Home",
+    "price": 25.5,
+    "tags": null,
+    "stock": 2.5
+  },
+  {
+    "id": 5,
+    "name": "Desk lamp",
+    "category": "Home",
+    "price": null,
+    "tags": [],
+    "stock": 4
+  },
+  {
+    "id": 6,
+    "name": "No category"
+  }
+]

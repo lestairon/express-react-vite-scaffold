@@ -1,0 +1,8 @@
+order_id,customer_id,customer_name,amount,currency,status,created_at
+o1,c1,Ana Gomez,120.50,USD,paid,2026-11-01T14:00:00Z
+o1,c1,Ana Gomez,120.50,USD,paid,2026-11-01T14:00:00Z
+o2,c2,  Ben Carter  ,250000,cop,PAID,2026-12-01T03:30:00Z
+o3,c3,"Diaz, Carla",abc,USD,paid,2026-11-30T23:30:00-05:00
+o4,,Dan Lee,-20.00,USD,pending,2026-02-30T10:00:00Z
+o5,c5,Eva Ruiz,,EUR,shipped,11/05/2026
+o6,c6,Finn Ross,10.00,USD,paid,
